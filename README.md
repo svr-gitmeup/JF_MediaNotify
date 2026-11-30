@@ -1,4 +1,4 @@
-# MediaNotify
+# JellyFin MediaNotifyer
 
 MediaNotify is a Jellyfin 10.11 plugin for new-media email notifications and media requests.
 
