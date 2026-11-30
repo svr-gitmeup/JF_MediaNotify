@@ -1,0 +1,35 @@
+{
+    "guid":  "7f3c2a91-6d84-4e5b-9c17-8a2f0e4b6d33",
+    "name":  "Media Notify \u0026 Requests",
+    "overview":  "Scheduled email digests for newly added media and an in-server media request system.",
+    "description":  "Collects newly added media and sends a single summary digest email on a configurable daily, weekly or monthly schedule (server local time), and provides a media request page where users can search (TMDB or the local library) or type a free-text request. Administrators review and approve requests from the dashboard, and can send a digest preview email. Supports Hebrew and English for both emails and the request form.",
+    "owner":  "svr-gitmeup",
+    "category":  "Notifications",
+    "imageUrl":  "",
+    "versions":  [
+                     {
+                         "version":  "1.16.0.0",
+                         "changelog":  "The new-episodes section of the update email now shows a clear table: the season number in one column and the numbers of the episodes that were added in the other, instead of a flat list of labels. A newly added series now shows the same table with the seasons and episodes that came with it (previously that information was dropped).",
+                         "targetAbi":  "10.11.0.0",
+                         "sourceUrl":  "https://github.com/svr-gitmeup/JF_MediaNotify/releases/download/v1.16.0.0/MediaNotify-1.16.0.0.zip",
+                         "checksum":  "08eacc6af83f54b98624e1214d553b01",
+                         "timestamp":  "2026-11-30T13:44:12Z"
+                     },
+                     {
+                         "version":  "1.15.0.0",
+                         "changelog":  "New-media emails now include a \"Watch trailer\" link for movies and series that have a trailer in the library metadata (from TMDB/YouTube), so users can open the trailer directly from the digest. Admin request notifications are now sent as a separate email to each configured admin address (previously a single message to all addresses, which some providers delivered to only one recipient).",
+                         "targetAbi":  "10.11.0.0",
+                         "sourceUrl":  "https://github.com/OWNER/MediaNotify/releases/download/v1.15.0.0/MediaNotify-1.15.0.0.zip",
+                         "checksum":  "9c39be770e3f6dc0d6fbc476af816065",
+                         "timestamp":  "2026-10-21T12:57:48Z"
+                     },
+                     {
+                         "version":  "1.14.0.0",
+                         "changelog":  "Emails now show the real title, year and synopsis from the library instead of the raw file name captured before metadata refresh. Added a \"Last week\" button per user that sends only the items added in the last 7 days (up to 50). The media request page is responsive (two panes on desktop, a poster carousel on mobile). The users list was rebuilt as centered flex rows so the name, email, checkbox and buttons line up. The \"buy me a coffee\" footer is now generated from the BUY ME COFFEE folder, and every build is kept in its own publish folder so an older version can be redeployed with -UseVersion.",
+                         "targetAbi":  "10.11.0.0",
+                         "sourceUrl":  "https://github.com/OWNER/MediaNotify/releases/download/v1.14.0.0/MediaNotify-1.14.0.0.zip",
+                         "checksum":  "c9e319e89233f2a00535018ebff7cf46",
+                         "timestamp":  "2026-10-21T12:37:45Z"
+                     }
+                 ]
+}
